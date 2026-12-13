@@ -64,3 +64,6 @@ Run the API-key selection and provider validation tests without making API calls
 ```bash
 python -m unittest discover -s tests
 ```
+
+Application code is in `src/research_crew/`; run it from the project root with
+`python main.py "<topic>"`.
